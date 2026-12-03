@@ -10,7 +10,7 @@ const CONFIG = {
     const today = Date.UTC(+date.year, +date.month - 1, +date.day);
     return Math.floor((today - Date.UTC(2026, 5, 17)) / 86400000) + 1;
   })(),
-  title: "Пугачев! Родина Емельяна!",
-  coords: "52.029356, 48.78226",
+  title: "Березово",
+  coords: "51.924081, 48.444334",
   place: "Вот он он!"
 };
